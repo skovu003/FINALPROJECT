@@ -2,7 +2,7 @@
 
 **Name:** Shreyas Kovuru
 **Project title:** Postcards From LA
-**GitHub repo URL:** ___________________________
+**GitHub repo URL:** [(https://skovu003.github.io/Personal-Portfolio/)]
 **Skills combined:** Video Editing + On-Device AI Subtitle generation
 
 ---
