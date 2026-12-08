@@ -1,15 +1,15 @@
 # Final Project Reflection
 
-**Name:** ___________________________
-**Project title:** ___________________________
+**Name:** Shreyas Kovuru
+**Project title:** Postcards From LA
 **GitHub repo URL:** ___________________________
-**Skills combined:** ___________________________ + ___________________________
+**Skills combined:** Video Editing + On-Device AI Subtitle generation
 
 ---
 
 ## 1. What I Made
 
-*In 2–3 sentences: What is your project? What does it do, and how do you experience it?*
+I made a music-synced video, using clips I recorded throughout the quarter whenever I went out with my friends. I titled it "Postcards From LA" since it takes place in the SoCal area which is exotic and interesting to me since I live in the Bay Area. *In 2–3 sentences: What is your project? What does it do, and how do you experience it?*
 
 ---
 
